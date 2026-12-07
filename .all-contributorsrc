@@ -1,0 +1,269 @@
+{
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 40,
+  "commit": false,
+  "contributors": [
+    {
+      "login": "davidzwa",
+      "name": "David Zwart",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6005355?v=4",
+      "profile": "https://github.com/davidzwa",
+      "contributions": [
+        "bug",
+        "code",
+        "maintenance",
+        "userTesting"
+      ]
+    },
+    {
+      "login": "mkevenaar",
+      "name": "Maurice Kevenaar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/834643?v=4",
+      "profile": "https://kevenaar.name",
+      "contributions": [
+        "security",
+        "maintenance",
+        "ideas",
+        "bug",
+        "review",
+        "infra"
+      ]
+    },
+    {
+      "login": "Tobikisss",
+      "name": "Tobias",
+      "avatar_url": "https://avatars.githubusercontent.com/u/45754890?v=4",
+      "profile": "https://github.com/Tobikisss",
+      "contributions": [
+        "ideas",
+        "maintenance",
+        "bug"
+      ]
+    },
+    {
+      "login": "tideline3d",
+      "name": "tideline3d",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12903320?v=4",
+      "profile": "https://tideline3d.com",
+      "contributions": [
+        "bug",
+        "ideas"
+      ]
+    },
+    {
+      "login": "windarrow3d",
+      "name": "WindArrow3d",
+      "avatar_url": "https://avatars.githubusercontent.com/u/91099282?v=4",
+      "profile": "https://github.com/windarrow3d",
+      "contributions": [
+        "bug",
+        "financial",
+        "ideas",
+        "userTesting",
+        "platform"
+      ]
+    },
+    {
+      "login": "lucian151",
+      "name": "Lucian Chapar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/33263520?v=4",
+      "profile": "http://lucianchapar.com",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "Dumnersm580",
+      "name": "Dumnersm580",
+      "avatar_url": "https://avatars.githubusercontent.com/u/80608783?v=4",
+      "profile": "https://github.com/Dumnersm580",
+      "contributions": [
+        "doc",
+        "ideas"
+      ]
+    },
+    {
+      "login": "tophattwaffle",
+      "name": "tophattwaffle",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6774125?v=4",
+      "profile": "http://www.tophattwaffle.com",
+      "contributions": [
+        "bug",
+        "ideas"
+      ]
+    },
+    {
+      "login": "rmhenn",
+      "name": "rmhenn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22482801?v=4",
+      "profile": "https://github.com/rmhenn",
+      "contributions": [
+        "ideas",
+        "bug"
+      ]
+    },
+    {
+      "login": "cyrixdx4",
+      "name": "cyrixdx4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/62126724?v=4",
+      "profile": "https://github.com/cyrixdx4",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "doucettom",
+      "name": "doucettom",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6595645?v=4",
+      "profile": "https://github.com/doucettom",
+      "contributions": [
+        "bug",
+        "ideas"
+      ]
+    },
+    {
+      "login": "ZombiesLoveMe",
+      "name": "Callum",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35661391?v=4",
+      "profile": "https://github.com/ZombiesLoveMe",
+      "contributions": [
+        "ideas"
+      ]
+    },
+    {
+      "login": "bharvey88",
+      "name": "bharvey88",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8107750?v=4",
+      "profile": "https://github.com/bharvey88",
+      "contributions": [
+        "bug",
+        "infra",
+        "platform"
+      ]
+    },
+    {
+      "login": "Mikec78660",
+      "name": "Mikec78660",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108021920?v=4",
+      "profile": "https://github.com/Mikec78660",
+      "contributions": [
+        "ideas"
+      ]
+    },
+    {
+      "login": "iandouglas",
+      "name": "w. ian douglas",
+      "avatar_url": "https://avatars.githubusercontent.com/u/168030?v=4",
+      "profile": "https://techinterview.guide",
+      "contributions": [
+        "ideas"
+      ]
+    },
+    {
+      "login": "InsanityAutomation",
+      "name": "InsanityAutomation",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38436470?v=4",
+      "profile": "http://insanityautomation.com/",
+      "contributions": [
+        "ideas",
+        "bug"
+      ]
+    },
+    {
+      "login": "LyfeOnEdge",
+      "name": "Andrew (LyfeOnEdge) (ArcticGentoo)",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26140376?v=4",
+      "profile": "https://github.com/LyfeOnEdge",
+      "contributions": [
+        "ideas"
+      ]
+    },
+    {
+      "login": "callanova",
+      "name": "callanova",
+      "avatar_url": "https://avatars.githubusercontent.com/u/175639705?v=4",
+      "profile": "https://github.com/callanova",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "thatguymendel",
+      "name": "thatguymendel",
+      "avatar_url": "https://avatars.githubusercontent.com/u/67444998?v=4",
+      "profile": "https://github.com/thatguymendel",
+      "contributions": [
+        "ideas"
+      ]
+    },
+    {
+      "login": "julien-printerbox",
+      "name": "julien-printerbox",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134132189?v=4",
+      "profile": "https://github.com/julien-printerbox",
+      "contributions": [
+        "ideas"
+      ]
+    },
+    {
+      "login": "Tbwan",
+      "name": "Tbwan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/44231748?v=4",
+      "profile": "https://github.com/Tbwan",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "nuvious",
+      "name": "David Cheeseman",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5287736?v=4",
+      "profile": "https://github.com/nuvious",
+      "contributions": [
+        "ideas",
+        "platform",
+        "infra"
+      ]
+    },
+    {
+      "login": "thatguy-jaysenodell",
+      "name": "That Guy Jaysen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/118288184?v=4",
+      "profile": "https://github.com/thatguy-jaysenodell",
+      "contributions": [
+        "bug",
+        "ideas",
+        "code"
+      ]
+    },
+    {
+      "login": "Zagethy",
+      "name": "Zagethy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6075740?v=4",
+      "profile": "http://design.zagethy.com",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "raykholo",
+      "name": "raykholo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7330584?v=4",
+      "profile": "https://github.com/raykholo",
+      "contributions": [
+        "code",
+        "bug"
+      ]
+    }
+  ],
+  "contributorsPerLine": 10,
+  "projectName": "fdm-monster",
+  "projectOwner": "fdm-monster",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "skipCi": true,
+  "commitConvention": "angular",
+  "commitType": "docs"
+}

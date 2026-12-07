@@ -1,0 +1,21 @@
+/.github
+/.idea
+.git
+/**/.env
+.gitignore
+*.txt
+/.build
+/.cache
+/.vscode
+/**/node_modules
+
+# Runtime and non-production folders
+/coverage
+/dist
+/fdm-monster
+/media
+/database
+/test
+/.all-contributorsrc
+/.whitesource
+/renovate.json
